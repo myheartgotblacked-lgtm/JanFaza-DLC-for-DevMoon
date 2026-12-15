@@ -1,61 +1,89 @@
 # JanFaza DLC for DevMoon
 
-**A community-made DLC and customization pack for DevMoon.**
+\<p align="center">
+&#x20; \<strong>A community-made customization DLC for DevMoon 4.5.0\</strong>
+\</p>
 
-JanFaza DLC is an independent community project created to expand the customization possibilities of [DevMoon](https://github.com/dramaqueen-1/devmoon).
+JanFaza is an unofficial DLC project created to expand the visual customization options of **DevMoon**.
 
-Our goal is to provide additional visual styles, overlay configurations, and customization options while keeping the original DevMoon application separate.
+The project provides custom Performance Bar presets, color schemes, and visual configurations designed for DevMoon.
 
 ## ✨ Features
 
-- Custom HUD themes and layouts
-- Additional overlay configurations
-- Custom visual styles
-- Easy-to-use configuration presets
-- Organized DLC files
-- Community-driven development
+- Custom Performance Bar themes
+- Red and black visual design
+- Custom FPS, CPU, and GPU colors
+- Background and accent color customization
+- Importable `.dovl` configuration files
+- Designed for DevMoon 4.5.0 (Windows x64)
 
-## 📦 Installation
+## 🎨 Available DLC
 
-Installation instructions will be added once the first compatible DLC release is available.
+### JanFaza Red 1.1
 
-## 🛠️ Compatibility
+\<details> \<summary>Preset information\</summary>
 
-- **Target application:** DevMoon
-- **Target version:** 4.5.0
-- **Platform:** Windows x64
-- **Project type:** Community DLC / Customization Pack
+- **Theme:** Red / Black
+- **Target:** DevMoon Performance Bar
+- **Format:** `.dovl`
+- **Version:** 1.1
 
-Compatibility will be verified against the actual DevMoon configuration format.
+\</details>
 
-## 📁 Project Structure
+## 📥 Installation
+
+1. Download the `.dovl` preset from the Releases section.
+2. Open DevMoon.
+3. Navigate to `Gaming → Overlay → Customize`.
+4. Open the `Share` tab.
+5. Import the JanFaza `.dovl` file.
+6. Return to the Customize section.
+7. Enable **Performance Bar customization**.
+
+Your JanFaza preset should now be applied.
+
+## 🖥️ Compatibility
+
+| Component        | Support       |
+| ---------------- | ------------- |
+| DevMoon          | Version 4.5.0 |
+| Operating System | Windows       |
+| Architecture     | x64           |
+| Preset Format    | `.dovl`       |
+| Performance Bar  | Supported     |
+
+Compatibility with other DevMoon versions has not yet been verified.
+
+## 📂 Repository Structure
 
 ```text
 JanFaza-DLC-for-DevMoon/
-├── Assets/
-├── Config/
-├── Themes/
+├── Presets/
+│   └── JanFaza-Red-1.1.dovl
 ├── README.md
 └── LICENSE
 ```
 
 ## ⚠️ Disclaimer
 
-JanFaza DLC is an unofficial, independent community project.
+JanFaza is an independent, unofficial community project.
 
-It is not affiliated with, endorsed by, or officially supported by the original DevMoon developers.
+It is not affiliated with, endorsed by, or officially supported by the developers of DevMoon.
 
-DevMoon remains the property of its respective developers.
+DevMoon and its associated trademarks belong to their respective owners.
 
 ## 👨‍💻 Credits
 
 - **DLC Developer:** Arian
-- **Original Project:** [dramaqueen-1/devmoon](https://github.com/dramaqueen-1/devmoon)
+- **Original Project:** [DevMoon](https://github.com/dramaqueen-1/devmoon)
 
 ## 📜 License
 
-License information will be added after the project structure and included assets are finalized.
+License information will be added when the project's distribution terms are finalized.
 
 ---
 
-**JanFaza DLC — Expanding the DevMoon Experience.**
+\<p align="center">
+&#x20; \<strong>JanFaza DLC\</strong>\<br>
+&#x20; Customizing the DevMoon Experience.
+\</p>
